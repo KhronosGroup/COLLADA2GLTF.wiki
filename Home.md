@@ -14,6 +14,7 @@ Download compiled binaries from the [Releases page](https://github.com/KhronosGr
 ```
 git clone --recurse-submodules https://github.com/KhronosGroup/COLLADA2GLTF.git
 ```
+
 ##### Windows
 
 * Install [CMake](http://cmake.org/cmake/resources/software.html)
