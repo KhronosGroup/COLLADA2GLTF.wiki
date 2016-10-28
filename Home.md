@@ -6,18 +6,18 @@ To get started, download the binary or build from source.
 
 ## Binaries
 
-Download compiled binaries from the [Releases page](https://github.com/KhronosGroup/glTF/releases).
+Download compiled binaries from the [Releases page](https://github.com/KhronosGroup/COLLADA2GLTF/releases).
 
 ## Building from Source
 
 #### Clone the glTF repo
 ```
-git clone --recurse-submodules https://github.com/KhronosGroup/glTF.git
+git clone --recurse-submodules https://github.com/KhronosGroup/COLLADA2GLTF.git
 ```
 ##### Windows
 
 * Install [CMake](http://cmake.org/cmake/resources/software.html)
-* `cd glTF/COLLADA2GLTF`
+* `cd COLLADA2GLTF`
 * `cmake CMakeLists.txt`
 
 open `COLLADA2GLTF.sln` and build the default startup project, `ALL_BUILD`.
@@ -28,7 +28,7 @@ open `COLLADA2GLTF.sln` and build the default startup project, `ALL_BUILD`.
 * Install dependencies with [brew](http://mxcl.github.com/homebrew/):
   * If you don't have brew: `ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"`
   * `brew install cmake pkgconfig pcre libpng` (*)
-* `cd glTF/COLLADA2GLTF`
+* `cd COLLADA2GLTF`
 * `cmake -G Xcode`
 
 > (*) if the PNG package is not found, the workaround is:
@@ -45,7 +45,7 @@ open `COLLADA2GLTF.xcodeproj` and build, or if you installed xcode command line 
 
 > cmake 2.8.9+ required
 
-* `cd glTF/COLLADA2GLTF`
+* `cd COLLADA2GLTF`
 * `cmake .`
 * `make`
 
