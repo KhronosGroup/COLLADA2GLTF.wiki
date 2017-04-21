@@ -36,6 +36,6 @@ Travis has a general purpose [tutorial](https://docs.travis-ci.com/user/encrypti
   * `travis encrypt GH_TOKEN=<token>`
 8. Update the `.travis.yml` configuration
   * In `after_success`, see the block `if [ "$TRAVIS_BRANCH" == "master" ]`
-  * In the last line of this block, change the url to match your fork (e.g. `github.com/KhronosGroup/COLLADA2GLTF` -> `github.com/MyUsername/COLLADA2GLTF`
+  * In the last line of this block, change the url to match your fork (e.g. `github.com/KhronosGroup/COLLADA2GLTF` -> `github.com/MyUsername/COLLADA2GLTF`)
   * `env:global:secure:<encrypted_token>`
   * *DO NOT* replace the variable `${GH_TOKEN}` with your token in `after_success`. This variable is set as a global environment variable when travis decrypts the key we just added
