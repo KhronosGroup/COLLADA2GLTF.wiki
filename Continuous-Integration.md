@@ -30,6 +30,7 @@ Travis has a general purpose [tutorial](https://docs.travis-ci.com/user/encrypti
   * `travis encrypt <token> --add deploy.api-key`
 5. Replace the key in `.travis.yml`
   * Set `deploy:api_key:secure:<encrypted_token>`
+  * Don't lose the raw token, you need it later for Appveyor, or else you will have to generate a new token
 6. Generate a personal access token for modifying the `latest` tag
   * Follow the steps in **3**, but this time for scope, select `write:repo_hook`
 7. Encrypt the token for the variable `$GH_TOKEN`
@@ -39,3 +40,15 @@ Travis has a general purpose [tutorial](https://docs.travis-ci.com/user/encrypti
   * In the last line of this block, change the url to match your fork (e.g. `github.com/KhronosGroup/COLLADA2GLTF` -> `github.com/MyUsername/COLLADA2GLTF`)
   * Set `env:global:secure:<encrypted_token>`
   * **DO NOT** replace the variable `${GH_TOKEN}` with your token in `after_success`. This variable is set as a global environment variable when travis decrypts the key we just added
+
+**Optional**: You could potentially generate one token with both OAuth scopes. I chose to separate them since Appveyor doesn't need `write:repo_hook` permissions.
+
+### Appveyor
+
+Appveyor has information about [deployment](https://www.appveyor.com/docs/deployment/github/) to GitHub releases which you may find helpful.
+
+1. Copy the `repo` or `public_repo` token you generated for Travis. (If you didn't do this, or you need a new token, follow [Travis](#travis) step **3**)
+2. After signing into Appveyor, in the account drop-down, select `Encrypt data` under `Tools`
+3. Paste your token into the form and encrypt it
+4. Replace the key in `appveyor.yml`
+  * `deploy:auth_token:secure:<encrypted_token>`
