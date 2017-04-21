@@ -14,7 +14,7 @@ If you want to set up CI for your own fork, you can follow these instructions to
 
 ### Travis
 
-Travis has a general purpose [tutorial](https://docs.travis-ci.com/user/encryption-keys/) on generating encryption keys that you may also find useful, as well as information about [deployment](https://docs.travis-ci.com/user/deployment/releases/) to GitHub releases.
+Travis has a general purpose [tutorial](https://docs.travis-ci.com/user/encryption-keys/) on generating encryption keys that you may find useful, as well as information about [deployment](https://docs.travis-ci.com/user/deployment/releases/) to GitHub releases.
 
 1. [Install Ruby](https://www.ruby-lang.org/en/downloads/)
 2. Install the Travis CLI in Ruby
