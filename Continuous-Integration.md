@@ -31,11 +31,11 @@ Travis has a general purpose [tutorial](https://docs.travis-ci.com/user/encrypti
 5. Replace the key in `.travis.yml`
   * Set `deploy:api_key:secure:<encrypted_token>`
 6. Generate a personal access token for modifying the `latest` tag
-  * Follow the steps in *3*, but this time for scope, select `write:repo_hook`
+  * Follow the steps in _3_, but this time for scope, select `write:repo_hook`
 7. Encrypt the token for the variable `$GH_TOKEN`
   * `travis encrypt GH_TOKEN=<token>`
 8. Update the `.travis.yml` configuration
   * In `after_success`, see the block `if [ "$TRAVIS_BRANCH" == "master" ]`
   * In the last line of this block, change the url to match your fork (e.g. `github.com/KhronosGroup/COLLADA2GLTF` -> `github.com/MyUsername/COLLADA2GLTF`)
   * Set `env:global:secure:<encrypted_token>`
-  * *DO NOT* replace the variable `${GH_TOKEN}` with your token in `after_success`. This variable is set as a global environment variable when travis decrypts the key we just added
+  * _DO NOT_ replace the variable `${GH_TOKEN}` with your token in `after_success`. This variable is set as a global environment variable when travis decrypts the key we just added
