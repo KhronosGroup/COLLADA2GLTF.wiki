@@ -10,7 +10,7 @@ In order to do this seamlessly, Travis and Appveyor need to be able to make chan
 
 ## Generating your own secure tokens
 
-If you want to set up CI for your own fork, you can follow these instructions to generate your own secure tokens.
+If you want to set up CI on a fork, you can follow these instructions to generate your own secure tokens.
 
 ### Travis
 
