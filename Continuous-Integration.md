@@ -27,7 +27,7 @@ Travis has a general purpose [tutorial](https://docs.travis-ci.com/user/encrypti
   * Click the `Generate token` button
   * Copy the token to your clipboard 
 4. Encrypt the token with the Travis CLI
-  * `travis encrypt <token> --add deploy.api-key`
+  * `travis encrypt <token>`
 5. Replace the key in `.travis.yml`
   * Set `deploy:api_key:secure:<encrypted_token>`
   * Don't lose the raw token, you need it later for Appveyor, or else you will have to generate a new token
