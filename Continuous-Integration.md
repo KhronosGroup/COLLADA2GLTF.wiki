@@ -1,5 +1,3 @@
-# About
-
 This project uses [Travis CI](https://travis-ci.org/) for generating Linux builds and [Appveyor](https://www.appveyor.com/) for generating Windows builds.
 
 When tags build successfully, the built binaries are pushed to [releases](https://github.com/KhronosGroup/COLLADA2GLTF/releases).
